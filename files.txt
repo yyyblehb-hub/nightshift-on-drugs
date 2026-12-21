@@ -121,3 +121,9 @@ models/items/toilet-paper.glb
 models/items/toothbrush.glb
 models/items/tree.glb
 models/items/wreath.glb
+models/outdoor/dead-tree.glb
+models/outdoor/oak-tree.glb
+models/outdoor/pine-tree.glb
+models/outdoor/spruce-tree.glb
+textures/outdoor/ground-dirt.jpg
+textures/outdoor/path-dirt.jpg
